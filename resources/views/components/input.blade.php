@@ -1,0 +1,1 @@
+<input {{ $attributes->merge(["class" => "block w-full py-2 px-3 text-zinc-900 border border-zinc-300 rounded-none bg-zinc-50 text-sm focus:ring-blue-500 focus:border-blue-500 dark:bg-zinc-700/60 dark:border-zinc-600 dark:placeholder-zinc-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"]) }}>
